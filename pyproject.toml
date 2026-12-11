@@ -8,6 +8,7 @@ license-files = ["LICENSE"]
 authors = [{ name = "Paul Inder", email = "paul@georgian.io" }]
 requires-python = ">=3.11,<3.12"
 dependencies = [
+    "meteorjson[orjson]>=3.12,<4",
     "anthropic>=0.117.0",
     "cohere>=7.0.6",
     "datasets>=3.2.0",
@@ -38,6 +39,7 @@ dev = [
 
 [tool.uv]
 package = false
+exclude-dependencies = ["orjson"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
